@@ -104,7 +104,7 @@ En la evaluación sobre el conjunto de prueba, los resultados fueron:
 
 * F1-score promedio ponderado: 0.9627
 
-* La clase ODS 3 (Salud y bienestar) alcanzó un F1-score de 0.966, la clase ODS 4 (Educación de calidad) obtuvo 0.973, mientras que la clase ODS 1 (Fin de la pobreza) presentó un valor más bajo de 0.933, repitiendo el patrón observado en los modelos anteriores debido a su menor representación en los datos.
+* La clase ODS 3  alcanzó un F1-score de 0.966, la clase ODS 4  obtuvo 0.973, mientras que la clase ODS 1  presentó un valor más bajo de 0.933, repitiendo el patrón observado en los modelos anteriores debido a su menor representación en los datos.
 
 En comparación con la regresión logística y el SVC lineal, este modelo obtuvo métricas muy cercanas, aunque con un ligero descenso en el F1-score de la clase minoritaria. 
 
@@ -141,6 +141,24 @@ En la evaluación sobre el conjunto de prueba, los resultados fueron:
 * La clase ODS 4 alcanzó un F1-score de 0.969, seguida de ODS 3  con 0.958. La clase ODS 1 obtuvo un valor más bajo de 0.930, manteniéndose como la más difícil de clasificar.
 
 **Complement Naive Bayes**
+
+Por ultimo, utilizamos el modelo Complement Naive Bayes configurado con un parámetro alpha=1.0. Decidimos incluir el algoritmo Complement Naive Bayes porque, al ser una variante de Naive Bayes, ofrece un mejor manejo de escenarios con desbalance de clases y puede ser más adecuado para tareas de clasificación de texto
+
+El hiperparámetro alpha controla el suavizado de Laplace:
+
+* Con valores bajos de alpha, el modelo confía más en los datos observados, lo que puede llevar a problemas cuando hay términos muy poco frecuentes.
+
+* Con valores altos de alpha, se ajustan más las probabilidades, lo que evita asignar probabilidades nulas a palabras poco comunes. Debido a esto, si el valor es demasiado alto, puede perder precisión al no diferenciar bien las clases.
+
+La matriz de confusión mostró un rendimiento adecuado, con la mayoría de las predicciones correctas. Los errores se concentraron principalmente en la clase ODS 3 (Salud y bienestar), que presentó algunos falsos negativos.
+
+En la evaluación sobre el conjunto de prueba, los resultados fueron:
+
+* Precisión general del modelo: 95.7%
+
+* F1-score promedio ponderado: 0.9568
+
+* La clase ODS 3  alcanzó un F1-score de 0.963, la clase ODS 4 obtuvo 0.964, mientras que la clase ODS 1 presentó un valor más bajo de 0.931.
 
 - ### Resultados  
 - ### Trabajo en equipo  
