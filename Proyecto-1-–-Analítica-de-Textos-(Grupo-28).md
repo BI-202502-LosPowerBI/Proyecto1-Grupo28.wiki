@@ -110,7 +110,35 @@ En comparación con la regresión logística y el SVC lineal, este modelo obtuvo
 
 **Ridge Classifier**
 
+Entrenamos un modelo de Ridge Classifier configurado con class_weight="balanced" para compensar el desbalance entre clases. Este algoritmo aplica una regresión lineal con regularización L2 para problemas de clasificación, lo que ayuda con el sobreajuste:
+
+* Con una regularización más débil, el modelo puede ajustarse demasiado a los datos de entrenamiento, aumentando el riesgo de sobreajuste.
+
+* Con una regularización más fuerte, los coeficientes se reducen, lo que hace que el modelo sea más estable y generalice mejor, aunque puede afectar la precisión si se pierde demasiada flexibilidad.
+
+La matriz de confusión mostró un buen desempeño general, con la mayoría de las predicciones correctas y un bajo número de errores. La clase ODS 1 (Fin de la pobreza) tuvo algunos falsos negativos, pero en menor cantidad que en otros modelos, lo que refleja una ligera mejora en su clasificación.
+
+En la evaluación sobre el conjunto de prueba, los resultados fueron:
+
+* Precisión general del modelo: 96.7%
+
+* F1-score promedio ponderado: 0.9669
+
+* La clase ODS 4 (Educación de calidad) alcanzó el mejor desempeño con un F1-score de 0.981, seguida de ODS 3 (Salud y bienestar) con 0.966. La clase ODS 1 (Fin de la pobreza) obtuvo un F1-score de 0.940, lo que representa una mejora frente al desempeño de este mismo grupo en modelos anteriores.
+
 **Linear SVC Calibrado**
+
+Este modelo de Linear Support Vector Classifier colo configuramos con class_weight="balanced" para compensar el desbalance entre clases y con un parámetro de regularización C=1.0. A este modelo se le aplicó un proceso de calibración con el método isotonic para que, además de predecir la clase, pudiera entregar probabilidades más confiables asociadas a cada predicción.
+
+La matriz de confusión mostró un desempeño correcto, aunque con un número de errores ligeramente mayor que el observado en el SVC lineal sin calibrar. En particular, se evidenciaron errores adicionales en las clases ODS 1 (Fin de la pobreza) y ODS 4 (Educación de calidad).
+
+En la evaluación sobre el conjunto de prueba, los resultados fueron:
+
+* Precisión general del modelo: 95.7%
+
+* F1-score promedio ponderado: 0.9567
+
+* La clase ODS 4 alcanzó un F1-score de 0.969, seguida de ODS 3  con 0.958. La clase ODS 1 obtuvo un valor más bajo de 0.930, manteniéndose como la más difícil de clasificar.
 
 **Complement Naive Bayes**
 
