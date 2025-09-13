@@ -182,7 +182,7 @@ En la evaluación sobre el conjunto de prueba, los resultados fueron:
 
 - ### Resultados  
 
-A continuación, probamos los seis modelos con el conjunto de validación independiente, con el objetivo de confirmar su capacidad de generalización y comparar su rendimiento en datos no utilizados durante el entrenamiento. Para la comparación tuvimos en cuenta principalmente los valores de F1-score promedio, ya que permiten equilibrar la precisión y el recall de cada clase. De esta manera, podiamos realizar una eleccion de los tres mejores modelos.
+A continuación, probamos los seis modelos con el conjunto de validación independiente, asi podemos verificar su capacidad de generalización y comparar su rendimiento en datos no utilizados durante el entrenamiento. Para la comparación tuvimos en cuenta principalmente los valores de F1-score promedio, ya que permiten equilibrar la precisión y el recall de cada clase. De esta manera, podiamos realizar una eleccion de los tres mejores modelos.
 
 - ### Trabajo en equipo  
 
