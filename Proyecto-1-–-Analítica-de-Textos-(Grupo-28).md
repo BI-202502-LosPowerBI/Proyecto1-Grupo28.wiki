@@ -18,7 +18,7 @@
 
 ## III. Etapa 1 – Construcción de Modelos de Analítica de Textos
 - ## Documentación del proceso de aprendizaje automático  
-### Canvas de Aprendizaje Automático
+> ### Canvas de Aprendizaje Automático
 
 | **Sección** | **Descripción** |
 |-------------|-----------------|
