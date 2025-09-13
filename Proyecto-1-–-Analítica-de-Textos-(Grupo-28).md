@@ -207,6 +207,28 @@ Santiago asumió el rol de líder de negocio. Fue responsable de redactar la des
 Juan Pablo trabajó como líder de datos. Ayudo a completar el canvas. Preparó el conjunto de datos, verificó su validez y completitud. Implementó el modelo de Regresión Logística y SVC lineal revisó sus métricas de evaluación y colaboro para poder juntar los resultados de los distintos algoritmos para integrarlos en la wiki.
 
 
+**Tiempo requerido para el desarrollo de la entrega:**
+
+- Juan Diego : 3,5 horas
+- Santiago : 3 horas
+- Juan Pablo : 3 horas
+
+**Distribución de puntos:**
+
+- Juan Diego : xx puntos
+- Santiago : xx puntos
+- Juan Pablo : xx puntos
+
+**Retos enfrentados:**
+
+...
+
+**Uso de ChatGPT en el proyecto:**
+
+..
+
+
+
 
 
 ## IV. Datos de Prueba
