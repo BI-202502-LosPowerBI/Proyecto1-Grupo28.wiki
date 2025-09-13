@@ -75,6 +75,8 @@ _Para ver los detalles numericos y el código de este proceso, dirigirse a la se
 
 Antes de pasar con los 3 modelos principales, cada integrante del grupo implementó dos modelos de clasificación distintos. De esta manera, se buscó explorar varios enfoques de aprendizaje supervisado y contar con diferentes alternativas. Esto nos permite identificar cuáles eran los más funcionales y apropiados para la clasificación y el problema del negocio.
 
+_Los modelos y las metricas obtenidas para cada uno se pueden encontrar en la sección 4 del [Notebook](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/wiki/Proyecto-1-%E2%80%93-Anal%C3%ADtica-de-Textos-(Grupo-28)#ii-notebook-del-proyecto)._
+
 **Regresión Logística** 
 
 Hicimos un modelo de Regresión Logística configurado con class_weight="balanced" para compensar el desbalance entre las clases y un máximo de 2000 iteraciones para asegurar la estabilidad en el entrenamiento.
