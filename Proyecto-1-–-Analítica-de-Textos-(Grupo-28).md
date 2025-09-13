@@ -197,7 +197,7 @@ Juan Pablo trabajó como líder de datos. Ayudo a completar el canvas. Preparó 
 
 
 
-## IV Datos de Prueba
+## IV. Datos de Prueba
 
 [Archivo de datos de prueba](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/blob/main/datos_prediccion_proyecto.xlsx)
 
