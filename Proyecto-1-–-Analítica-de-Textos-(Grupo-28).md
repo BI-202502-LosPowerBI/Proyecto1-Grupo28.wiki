@@ -12,17 +12,7 @@
 
 ---
 
-## II. Entregas
-
----
-
-
-## III. Actividades
-
-
----
-
-## IV. Etapa 1 – Construcción de Modelos de Analítica de Textos
+## II. Etapa 1 – Construcción de Modelos de Analítica de Textos
 - Documentación del proceso de aprendizaje automático  
 - Entendimiento y preparación de los datos  
 - Modelado y evaluación  
@@ -36,6 +26,6 @@
 
 
 
-## VII. Notebook del Proyecto
+## III. Notebook del Proyecto
 
 
