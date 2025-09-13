@@ -1,4 +1,6 @@
  **Grupo:** 28 
+
+
 **Integrantes:** 
 
 ---
@@ -12,7 +14,7 @@
 
 ## II. Entregas
 
-
+---
 
 
 ## III. Actividades
