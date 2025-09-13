@@ -225,13 +225,20 @@ Juan Pablo trabajó como líder de datos. Ayudo a completar el canvas. Preparó 
 - Santiago : xx puntos
 - Juan Pablo : xx puntos
 
-**Retos enfrentados:**
-
-...
 
 **Uso de ChatGPT en el proyecto:**
 
-..
+Esta IA fue de apoyo en el proyecto en aquellos momentos en los que se desconocían los métodos para poder desarrollar ciertas acciones que se requerían. Se comprende desde código desconocido para el desarrollo de modelos, hasta los inputs correctos para poder integrar las gráficas de análisis. Cumplió la labor de recurso en caso de desconocimiento o estancamiento precisamente.
+
+
+**Reuniones de Grupo:**
+
+| **Reunión** | **Descripción** |
+|-------------|-----------------|
+| **Reunión de lanzamiento y planeación** | El día viernes 5 de Septiembre, se desarrollo dicha reunión, en la que fueron participes todos los integrantes del grupo. Sobre todo, se establecieron los roles, las tareas a realizar, y todas las consideraciones relevantes que debíamos de tener en cuenta para la culminación exitosa del proyecto. Los detalles asociados a la misma se encuentran en la parte posterior de la sección, en la que se indaga en las labores personales de cada uno. |
+| **Reunión de ideación** | El día viernes 5 de Septiembre se llevó a cabo esta reunión, que es una continuación de la de lanzamiento. Precisamente analizamos a cabalidad las diferentes implicaciones para el negocio de que tan bueno o malo haría sido nuestro modelo. Para eso mismo tuvimos bastante presentes los objetivos iniciales de la organización, así como las motivaciones sociales envueltas. Igualmente, al ser un segmento de soluciones bastante amplio acotamos el enfoque que se le tenía que dar; particularmente a los ODSs asignados preliminarmente.|
+| **Reuniones de seguimiento** | Las reuniones de seguimiento se designaron desde la fecha de reunión inicial, todos los lunes luego de la clase de Inteligencia de Negocios, a las 12:30 del mediodía. Básicamente comentamos en horario presencial los avances y dudas que surgían, y considerando lo complementarias que eran cada una de las asignaciones, al presentarse cualquier problema, nos apoyamos mutuamente en espacio virtual en las noches del mismo día. De ese modo teníamos los tres bastante presente el desarrollo y el enfoque que se le estaba dando al proyecto, todo con el fin de poder proveer el mejor producto posible.  |
+| **Reunión de finalización** | El día 13 de Septiembre a las 2:00pm se llevó a cabo la consolidación del trabajo final. Esta fecha fue sustancial ya que luego de desarrollar el Notebook en su totalidad, completamos aspectos de documentación y de explicación del proceso dentro de la Wiki. Además de eso, se grabo exitosamente el vídeo requerido, que es prueba del proceso atravesado, y que lo finaliza de la mejor manera. |
 
 
 
