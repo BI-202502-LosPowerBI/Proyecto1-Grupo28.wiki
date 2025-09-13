@@ -144,11 +144,11 @@ En la evaluación sobre el conjunto de prueba, los resultados fueron:
 
 Por ultimo, utilizamos el modelo Complement Naive Bayes configurado con un parámetro alpha=1.0. Decidimos incluir el algoritmo Complement Naive Bayes porque, al ser una variante de Naive Bayes, ofrece un mejor manejo de escenarios con desbalance de clases y puede ser más adecuado para tareas de clasificación de texto
 
-El hiperparámetro alpha controla el suavizado de Laplace:
+En este caso el Alpha: 
 
-* Con valores bajos de alpha, el modelo confía más en los datos observados, lo que puede llevar a problemas cuando hay términos muy poco frecuentes.
+* Con valores bajos, el modelo confía más en los datos observados, lo que puede llevar a problemas cuando hay términos muy poco frecuentes.
 
-* Con valores altos de alpha, se ajustan más las probabilidades, lo que evita asignar probabilidades nulas a palabras poco comunes. Debido a esto, si el valor es demasiado alto, puede perder precisión al no diferenciar bien las clases.
+* Con valores altos, se ajustan más las probabilidades, asi no se asignan probabilidades nulas a palabras poco comunes. Debido a esto, si el valor es demasiado alto, puede perder precisión al no diferenciar bien las clases.
 
 La matriz de confusión mostró un rendimiento adecuado, con la mayoría de las predicciones correctas. Los errores se concentraron principalmente en la clase ODS 3 (Salud y bienestar), que presentó algunos falsos negativos.
 
