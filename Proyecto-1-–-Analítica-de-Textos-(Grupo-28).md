@@ -194,7 +194,7 @@ Luego, estos tres modelos se evaluaron con el conjunto de validación. La siguie
 
 <img width="989" height="590" alt="image" src="https://github.com/user-attachments/assets/ac496e29-538d-4f40-abbe-f1e590126b05" />
 
-Los resultados en validación mostraron buenos resultados de estos tres algoritmos, con métricas muy cercanas entre sí. En particular, la Regresión Logística alcanzó el mejor F1-score (0.974), seguida por Ridge Classifier y por ultimo  Linear SVC.
+Los resultados en validación mostraron un buen desempeño de estos tres algoritmos, con métricas muy cercanas entre sí. En particular, la Regresión Logística alcanzó el mejor F1-score (0.974), seguida por Ridge Classifier y, por último, Linear SVC. Con base en esto, se decidió escoger la **Regresión Logística** como el modelo final del proyecto, al ser el que mostró un mejor resultado y balance de metricas como la precisión, recall y F1-score, además de tener buen rendimiento en los datos de prueba y en la validación.
 
 - ### Trabajo en equipo  
 
