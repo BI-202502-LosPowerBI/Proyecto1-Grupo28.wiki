@@ -22,7 +22,7 @@
 
 | **Sección** | **Descripción** |
 |-------------|-----------------|
-| **Tarea de Aprendizaje** | ¿Cuál es el tipo de aprendizaje? (supervisado, no supervisado, etc.). ¿Qué se predice? ¿Cuáles son los posibles resultados? ¿Cuándo se observan los resultados? |
+| **Tarea de Aprendizaje** | Es un aprendizaje supervisado en el que se asigna a cada opinión ciudadana una etiqueta correspondiente a un ODS (1, 3 o 4). Los resultados posibles son: clasificación en ODS 1 (Fin de la pobreza), ODS 3 (Salud y bienestar) u ODS 4 (Educación de calidad) y estos se obtienen en el instante de recibir un nuevo texto (tiempo cercano al real). |
 | **Decisiones** | ¿Cómo se convierten los resultados del modelo en recomendaciones o decisiones procesables para el usuario final? |
 | **Propuesta de Valor** | ¿Quién es el beneficiario final? ¿De qué organización/empresa es? ¿Qué problemas específicos se abordan? ¿Qué riesgos puede tener para ese beneficiario el uso de este modelo? |
 | **Recolección de Datos (No diligenciar)** | ¿Cómo se obtiene el conjunto inicial de datos (bases de datos, APIs, etiquetado manual, etc.)? ¿Qué estrategias se aplican para actualizar los datos continuamente, controlando costos y manteniendo vigencia? |
