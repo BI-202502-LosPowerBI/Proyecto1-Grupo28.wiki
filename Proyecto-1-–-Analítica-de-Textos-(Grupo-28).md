@@ -73,6 +73,8 @@ _Para ver los detalles numericos y el código de este proceso, dirigirse a la se
 
 - ### Modelado y evaluación  
 
+Antes de pasar con los 3 modelos principales, cada integrante del grupo implementó dos modelos de clasificación distintos. De esta manera, se buscó explorar varios enfoques de aprendizaje supervisado y contar con diferentes alternativas. Esto nos permite identificar cuáles eran los más funcionales y apropiados para el la clasificación y el problema del negocio.
+
 **Regresión Logística** 
 
 Hicimos un modelo de Regresión Logística configurado con class_weight="balanced" para compensar el desbalance entre las clases y un máximo de 2000 iteraciones para asegurar la estabilidad en el entrenamiento.
