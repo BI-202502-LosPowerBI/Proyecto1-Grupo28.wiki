@@ -63,9 +63,17 @@ _Para ver los detalles numericos y el código de este proceso, dirigirse a la se
 
 **Regresión Logística** 
 
-Hicimos una evaluación tanto del conjunto de prueba como del de validación utilizando métricas como precisión, recall, F1-score y la matriz de confusión. En las matrices se evidenció que la mayoría de los casos correspondieron a verdaderos positivos, mientras que los falsos positivos y falsos negativos fueron pocos y se distribuyeron de manera uniforme entre las clases.
+Hicimos un modelo de Regresión Logística configurado con class_weight="balanced" para compensar el desbalance entre las clases y un máximo de 2000 iteraciones para asegurar la estabilidad en el entrenamiento.
 
-En el conjunto de prueba el modelo alcanzó una precisión del 96% y un F1-score superior a 0.93 en todas las clases, lo que refleja un desempeño consistente. Posteriormente, al validar con un conjunto independiente, se obtuvo incluso una mejora con una precisión cercana al 98% y un F1-score promedio de 0.974, lo que demuestra que el modelo generaliza de manera adecuada.
+La matriz de confusión evidenció que la mayoría de los casos fueron clasificados correctamente, con pocos errores repartidos entre las clases. En particular, la clase ODS 1 (Fin de la pobreza) presentó algunos falsos negativos, mientras que ODS 3 (Salud y bienestar) y ODS 4 (Educación de calidad) mostraron un desempeño más alto.
+
+En la evaluación sobre el conjunto de prueba, los resultados fueron:
+
+* Precisión general del modelo: 96.3%
+
+* F1-score promedio ponderado: 0.9627
+
+* La clase ODS 4 alcanzó el mejor desempeño con un F1-score de 0.976, seguida de ODS 3 con 0.963, mientras que la clase ODS 1 obtuvo un F1-score de 0.934.
 
 **SVC Lineal**
 
