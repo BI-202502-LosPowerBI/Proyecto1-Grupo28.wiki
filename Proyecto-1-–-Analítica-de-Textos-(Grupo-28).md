@@ -65,7 +65,7 @@ _Para ver los detalles numericos y el código de este proceso, dirigirse a la se
 
 En el conjunto de prueba el modelo alcanzó una precisión del 96% y un F1-score superior a 0.93 en todas las clases, lo que refleja un desempeño consistente. Posteriormente, al validar con un conjunto independiente, se obtuvo incluso una mejora con una precisión cercana al 98% y un F1-score promedio de 0.974, lo que demuestra que el modelo generaliza de manera adecuada.
 
-**SVC Lineal **
+**SVC Lineal**
 
 **SGC**
 
