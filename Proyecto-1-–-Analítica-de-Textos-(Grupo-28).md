@@ -31,7 +31,7 @@
 | **Aprendizaje (Uso del Modelo)** | ¿El modelo se usa por lotes o en tiempo real? ¿Con qué frecuencia se usa? |
 | **Construcción de Modelos** | ¿Cuántos modelos se necesitan? ¿Cada cuánto deben actualizarse? ¿Cuánto tiempo se dispone para su construcción y evaluación? |
 | **Ingeniería de Características** | ¿Qué variables/características se utilizan? ¿Qué transformaciones se aplican a los datos originales (limpieza, normalización, agregaciones)? |
-| **Monitoreo ** | N/A |
+| **Monitoreo** | N/A |
 
 
 - Entendimiento y preparación de los datos  
