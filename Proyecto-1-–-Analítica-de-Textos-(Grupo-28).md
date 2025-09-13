@@ -184,7 +184,17 @@ En la evaluación sobre el conjunto de prueba, los resultados fueron:
 
 - ### Resultados  
 
-A continuación, probamos los seis modelos con el conjunto de validación independiente, asi podemos verificar su capacidad de generalización y comparar su rendimiento en datos no utilizados durante el entrenamiento. Para la comparación tuvimos en cuenta principalmente los valores de F1-score promedio, ya que permiten equilibrar la precisión y el recall de cada clase. De esta manera, podiamos realizar una eleccion de los tres mejores modelos.
+A continuación, comparamos las metricas de los seis modelos, para elegir los mejores 3 y ya con estos modelos podemos verificar su capacidad de generalización y comparar su rendimiento en datos no utilizados durante el entrenamiento (Usando los datos de validación). Para la comparación tuvimos en cuenta principalmente los valores de F1-score promedio, ya que permiten equilibrar la precisión y el recall de cada clase.
+
+<img width="989" height="590" alt="image" src="https://github.com/user-attachments/assets/3d29faf9-1d97-4e5c-a5d5-333700b2ab76" />
+
+De acuerdo con estos resultados, los tres modelos con mejor rendimiento fueron Regresión Logística, Ridge Classifier y Linear SVC, los cuales se destacaron por mantener un F1-score macro superior al 0.96 y un desempeño consistente en las tres clases.
+
+Luego, estos tres modelos se evaluaron con el conjunto de validación. La siguiente gráfica muestra sus métricas comparativas:
+
+<img width="989" height="590" alt="image" src="https://github.com/user-attachments/assets/ac496e29-538d-4f40-abbe-f1e590126b05" />
+
+Los resultados en validación mostraron buenos resultados de estos tres algoritmos, con métricas muy cercanas entre sí. En particular, la Regresión Logística alcanzó el mejor F1-score (0.974), seguida por Ridge Classifier y por ultimo  Linear SVC.
 
 - ### Trabajo en equipo  
 
