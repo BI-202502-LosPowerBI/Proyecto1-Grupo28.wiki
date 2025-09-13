@@ -17,7 +17,7 @@
 ---
 
 ## III. Etapa 1 – Construcción de Modelos de Analítica de Textos
-- ## Documentación del proceso de aprendizaje automático  
+- ### Documentación del proceso de aprendizaje automático  
 ### Modelo Canvas 
 
 | **Sección** | **Descripción** |
@@ -34,7 +34,7 @@
 | **Monitoreo** | N/A |
 
 
-- ## Entendimiento y preparación de los datos 
+- ### Entendimiento y preparación de los datos 
 En esta etapa realizamos un análisis exploratorio de los datos con el fin de comprender mejor tanto la variable objetivo como las variables explicativas.
 
 Primero, analizamos la distribución de la variable objetivo (ODS 1, 3 y 4). Los resultados mostraron un desbalance en las clases: la mayoría de las opiniones corresponden al ODS 4 (42%), seguido del ODS 3 (37%) y finalmente el ODS 1 (21%). Esto puede llegar a afectar el desempeño de los modelos de clasificación, especialmente en la clase con menos datos, y sugiere la necesidad de hacer un balanceo en los datos mas adelante.
@@ -43,9 +43,9 @@ Luego, exploramos las características de los textos, particularmente su longitu
 
 _Para ver de manera más específica los datos, dirigirse a la sección 2 dentro del [Notebook](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/wiki/Proyecto-1-%E2%80%93-Anal%C3%ADtica-de-Textos-(Grupo-28)#ii-notebook-del-proyecto)._
 
-- Modelado y evaluación  
-- Resultados  
-- Trabajo en equipo  
+- ### Modelado y evaluación  
+- ### Resultados  
+- ### Trabajo en equipo  
 
 
 
