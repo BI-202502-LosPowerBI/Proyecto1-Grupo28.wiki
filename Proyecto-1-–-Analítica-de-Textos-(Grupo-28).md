@@ -29,7 +29,7 @@
 | **Fuentes de Datos** | ¿Qué fuentes de datos se utilizan (archivos, APIs, bases de datos internas/externas)? ¿Son adecuadas para el objetivo del análisis? |
 | **Simulación de Impacto** | ¿Cuáles son los valores de costo/beneficio de las decisiones (in)correctas? ¿Cuáles son los criterios de éxito del modelo? ¿Existen restricciones de equidad? |
 | **Aprendizaje (Uso del Modelo)** | ¿El modelo se usa por lotes o en tiempo real? ¿Con qué frecuencia se usa? |
-| **Construcción de Modelos** | ¿Cuántos modelos se necesitan? ¿Cada cuánto deben actualizarse? ¿Cuánto tiempo se dispone para su construcción y evaluación? |
+| **Construcción de Modelos** | En este proyecto se implementarán al menos tres algoritmos supervisados, con el fin de comparar su desempeño y seleccionar el más adecuado. El modelo deberá actualizarse cuando se disponga de nuevos datos que esten mas actualizados o en el momento en que su rendimiento caiga por debajo del umbral esperado. Se cuenta con aproximadamente dos semanas para la construcción inicial de los modelos, y para realizar los ajustes y la evaluación correspondiente. |
 | **Ingeniería de Características** | ¿Qué variables/características se utilizan? ¿Qué transformaciones se aplican a los datos originales (limpieza, normalización, agregaciones)? |
 | **Monitoreo** | N/A |
 
