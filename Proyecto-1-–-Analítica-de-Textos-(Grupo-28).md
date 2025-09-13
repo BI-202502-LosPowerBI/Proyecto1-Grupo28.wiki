@@ -3,6 +3,9 @@
 
 ### **Integrantes:** 
 
+* Juan Diego Rodriguez Barragan -
+* Juan Pablo Reyes Romero - 
+* Santiago Pineda Quintero - 202023262
 
 
 ## I. Descripción General
