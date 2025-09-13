@@ -6,6 +6,18 @@
 ---
 
 ## I. Descripción General
+
+Este proyecto tiene como propósito aplicar técnicas de analítica de textos y aprendizaje automático para clasificar opiniones ciudadanas en relación con los Objetivos de Desarrollo Sostenible (ODS) priorizados: ODS 1 (Fin de la pobreza), ODS 3 (Salud y bienestar) y ODS 4 (Educación de calidad).
+
+**Objetivos del proyecto:**
+
+* Desarrollar modelos de clasificación supervisada capaces de asociar automáticamente opiniones ciudadanas a los ODS seleccionados.
+
+* Evaluar diferentes algoritmos de aprendizaje automático y comparar su desempeño en términos de precisión, recall y F1-score.
+
+* Seleccionar los modelos con mejor desempeño y analizar su capacidad de generalización en un conjunto de validación independiente.
+
+* Proponer un enfoque de analítica de textos que pueda ser utilizado por entidades como el Fondo de Población de las Naciones Unidas (UNFPA).
  
 
 ---
