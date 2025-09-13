@@ -196,6 +196,10 @@ Luego, estos tres modelos se evaluaron con el conjunto de validación. La siguie
 
 Los resultados en validación mostraron un buen desempeño de estos tres algoritmos, con métricas muy cercanas entre sí. En particular, la Regresión Logística alcanzó el mejor F1-score (0.974), seguida por Ridge Classifier y, por último, Linear SVC. Con base en esto, se decidió escoger la **Regresión Logística** como el modelo final del proyecto, al ser el que mostró un mejor resultado y balance de metricas como la precisión, recall y F1-score, además de tener buen rendimiento en los datos de prueba y en la validación.
 
+
+Esto ahora funciona para convertir miles de comentarios en información estructurada y comparable en el tiempo. El modelo elegido demostró un desempeño confiable al clasificar las opiniones ciudadanas en los tres temas priorizados: pobreza, salud y educación. De esta manera, la organización puede transformar una gran cantidad de comentarios en información clara y organizada, con un nivel de precisión alto. En términos prácticos, esto significa que ahora es posible entender mejor qué preocupa a la gente, seguir tendencias a lo largo del tiempo y contar con bases sólidas para tomar decisiones, para luego medir el impacto de las acciones implementadas. Igualmente, se identificaron las palabras más destacadas en cada ODS, que sirven para resumir el contenido típico de las opiniones y ayudan a interpretar el enfoque de las conversaciones.
+
+
 - ### Trabajo en equipo  
 
 **Rol de cada integrante:**
