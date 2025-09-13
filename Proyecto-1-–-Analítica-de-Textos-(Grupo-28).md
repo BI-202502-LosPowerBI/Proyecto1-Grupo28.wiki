@@ -61,13 +61,52 @@ _Para ver los detalles numericos y el código de este proceso, dirigirse a la se
 
 - ### Modelado y evaluación  
 
-**Regresión Logística:** Hicimos una evaluación tanto del conjunto de prueba como del de validación utilizando métricas como precisión, recall, F1-score y la matriz de confusión. En las matrices se evidenció que la mayoría de los casos correspondieron a verdaderos positivos, mientras que los falsos positivos y falsos negativos fueron pocos y se distribuyeron de manera uniforme entre las clases.
+**Regresión Logística** 
+
+Hicimos una evaluación tanto del conjunto de prueba como del de validación utilizando métricas como precisión, recall, F1-score y la matriz de confusión. En las matrices se evidenció que la mayoría de los casos correspondieron a verdaderos positivos, mientras que los falsos positivos y falsos negativos fueron pocos y se distribuyeron de manera uniforme entre las clases.
 
 En el conjunto de prueba el modelo alcanzó una precisión del 96% y un F1-score superior a 0.93 en todas las clases, lo que refleja un desempeño consistente. Posteriormente, al validar con un conjunto independiente, se obtuvo incluso una mejora con una precisión cercana al 98% y un F1-score promedio de 0.974, lo que demuestra que el modelo generaliza de manera adecuada.
 
 **SVC Lineal**
 
-**SGC**
+Entrenamos un modelo de Support Vector Classifier (SVC) lineal, configurado con class_weight="balanced" para compensar el desbalance de clases y un parámetro de regularización C=1.0. Este hiperparámetro C controla el equilibrio entre lograr un margen amplio y minimizar los errores de clasificación:
+
+* Valores pequeños de C generan un margen más amplio pero permiten más errores, lo que favorece la generalización.
+* Valores grandes de C fuerzan al modelo a clasificar correctamente todos los puntos de entrenamiento, a costa de un margen más pequeño y mayor riesgo de sobreajuste.
+
+La matriz de confusión evidenció que la gran mayoría de predicciones fueron correctas, con pocos errores dispersos entre las clases. Aunque se utilizó class_weight="balanced" para compensar el desbalance, la clase ODS 1 continúa siendo la más difícil de clasificar. 
+
+En la evaluación sobre el conjunto de prueba, los resultados fueron los siguientes:
+
+* Precisión general del modelo: 96.5%
+* F1-score promedio ponderado: 0.9648
+* La clase ODS 4 (Educación de calidad) alcanzó el mejor desempeño con un F1-score de 0.978, seguida de ODS 3 (Salud y bienestar) con 0.963. La clase ODS 1 (Fin de la pobreza) obtuvo un F1-score de 0.939, ligeramente menor debido a la menor representación de esta categoría en los datos.
+
+En comparación con la regresión logística, el SVC lineal obtuvo métricas muy cercanas, lo que muestra que este modelo también puede ser una opción viable para ser considerado.
+
+
+
+**SGD Classifier**
+
+Entrenamos un modelo de Stochastic Gradient Descent Classifier configurado con loss="log_loss" para optimizar la función logística y con class_weight="balanced" para compensar el desbalance entre las clases. Se estableció un valor de regularización alpha=1e-4 y se permitió un máximo de 2000 iteraciones para darle al modelo suficientes pasos de aprendizaje y asegurar que lograra un ajuste estable.
+
+El hiperparámetro alpha controla la regularización:
+
+* Valores pequeños de alpha reducen la penalización, lo que permite que el modelo se ajuste más estrechamente a los datos de entrenamiento, con riesgo de sobreajuste.
+
+* Valores grandes de alpha aplican una regularización más fuerte, lo que hace que el modelo sea más simple y generalice mejor, aunque puede dejar de capturar diferencias finas entre las clases.
+
+La matriz de confusión mostró un comportamiento muy similar a los modelos anteriores, con la mayoría de predicciones correctas y errores dispersos en bajas proporciones. Los principales errores se observaron en la clase ODS 1 (Fin de la pobreza), donde hubo algunos falsos negativos.
+
+En la evaluación sobre el conjunto de prueba, los resultados fueron:
+
+* Precisión general del modelo: 96.3%
+
+* F1-score promedio ponderado: 0.9627
+
+* La clase ODS 3 (Salud y bienestar) alcanzó un F1-score de 0.966, la clase ODS 4 (Educación de calidad) obtuvo 0.973, mientras que la clase ODS 1 (Fin de la pobreza) presentó un valor más bajo de 0.933, repitiendo el patrón observado en los modelos anteriores debido a su menor representación en los datos.
+
+En comparación con la regresión logística y el SVC lineal, este modelo obtuvo métricas muy cercanas, aunque con un ligero descenso en el F1-score de la clase minoritaria. 
 
 **Ridge Classifier**
 
