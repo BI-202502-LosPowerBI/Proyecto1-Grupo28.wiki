@@ -44,7 +44,7 @@ Luego, exploramos las características de los textos, particularmente su longitu
 
 _Para ver de manera más específica los datos, dirigirse a la sección 2 dentro del [Notebook](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/wiki/Proyecto-1-%E2%80%93-Anal%C3%ADtica-de-Textos-(Grupo-28)#ii-notebook-del-proyecto)._
 
-Luego para la preparación de los datos: 
+Siguiendo con la preparación de los datos: 
 
 Primero, revisamos la unicidad de las filas para asegurarnos de que no hubiera duplicados en el set de los datos. Confirmamos que todas las observaciones eran únicas, por lo que no fue necesario eliminar registros en este paso.
 
