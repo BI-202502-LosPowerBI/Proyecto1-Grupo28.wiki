@@ -8,12 +8,16 @@
 ## I. Descripción General
  
 
+---
 
+
+
+## II. Notebook del Proyecto
 
 ---
 
-## II. Etapa 1 – Construcción de Modelos de Analítica de Textos
-- Documentación del proceso de aprendizaje automático  
+## III. Etapa 1 – Construcción de Modelos de Analítica de Textos
+- #Documentación del proceso de aprendizaje automático  
 # Canvas de Aprendizaje Automático
 
 | **Sección** | **Descripción** |
@@ -42,6 +46,6 @@
 
 
 
-## III. Notebook del Proyecto
+## IV. Video
 
 
