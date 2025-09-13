@@ -3,7 +3,7 @@
 
 **Integrantes:** 
 
----
+
 
 ## I. Descripción General
 
@@ -20,13 +20,10 @@ Este proyecto tiene como propósito aplicar técnicas de analítica de textos y 
 * Proponer un enfoque de analítica de textos que pueda ser utilizado por entidades como el Fondo de Población de las Naciones Unidas (UNFPA).
  
 
----
-
-
 
 ## II. Notebook del Proyecto
 
----
+
 
 ## III. Etapa 1 – Construcción de Modelos de Analítica de Textos
 - ### Documentación del proceso de aprendizaje automático  
@@ -184,9 +181,6 @@ En la evaluación sobre el conjunto de prueba, los resultados fueron:
 - ### Trabajo en equipo  
 
 
-
-
----
 
 
 
