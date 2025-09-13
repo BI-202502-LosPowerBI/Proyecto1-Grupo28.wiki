@@ -52,7 +52,7 @@ Después verificamos la completitud de la información, comprobando que no exist
 
 En cuanto a la validez y consistencia, confirmamos que no hubiera textos vacíos o repetidos. Esto era importante para evitar sesgos y redundancias en el entrenamiento del modelo. Tras las pruebas, se verifico que todos los registros eran válidos y no se encontraron problemas en este aspecto.
 
-Posteriormente, realizamos la división de los datos en conjuntos de entrenamiento, prueba y validación. El set de datos se dividió de la siguiente manera, quedando aproximadamente un 70% para entrenamiento, un 20% para prueba y un 10% para validación. Así buscamos realizar las pruebas y entrenamientos de los modelos pensados. Luego para que no quede ningún sesgo sobre los datos de prueba se usan al final usar los datos de validación para elegir los mejores 3 modelos. 
+Posteriormente, realizamos la división de los datos en conjuntos de entrenamiento, prueba y validación. El set de datos se dividió de la siguiente manera, quedando aproximadamente un 70% para entrenamiento, un 20% para prueba y un 10% para validación. Así buscamos realizar las pruebas y entrenamientos de los modelos pensados. Luego para que no quede ningún sesgo sobre los datos de prueba se usan al final los datos de validación para elegir los mejores 3 modelos. 
 
 Finalmente, procedimos con la vectorización de los textos utilizando TF-IDF. Este proceso permitió transformar los textos en representaciones numéricas considerando unigramas y bigramas, descartando términos muy raros o demasiado frecuentes y normalizando los acentos. El resultado fue un vocabulario de más de dos mil términos, que sirvió como base para entrenar y evaluar los diferentes algoritmos.
 
