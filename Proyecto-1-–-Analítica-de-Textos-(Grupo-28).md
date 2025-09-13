@@ -41,7 +41,7 @@ Primero, analizamos la distribución de la variable objetivo (ODS 1, 3 y 4). Los
 
 Luego, exploramos las características de los textos, particularmente su longitud en palabras y caracteres. Identificamos que los textos tienen en promedio alrededor de 108 palabras y 683 caracteres, con una dispersión moderada. La mayoría de los textos se encuentran entre 80 y 130 palabras, aunque existen algunos más extensos que superan las 250 palabras. Este análisis nos permitió entender que los datos son lo suficientemente descriptivos para ser procesados por técnicas de representación como TF-IDF o embeddings. 
 
-_Para ver de manera más específica los datos, dirigirse al Notebook en la sección 2._
+_Para ver de manera más específica los datos, dirigirse al [Notebook](url) en la sección 2._
 
 - Modelado y evaluación  
 - Resultados  
