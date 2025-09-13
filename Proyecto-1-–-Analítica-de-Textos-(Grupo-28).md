@@ -186,6 +186,14 @@ A continuación, probamos los seis modelos con el conjunto de validación indepe
 
 - ### Trabajo en equipo  
 
+**Rol de cada integrante:**
+
+Juan Diego fue el líder de proyecto y de analítica. Se encargó de coordinar las reuniones, organizar la distribución de tareas y subir la entrega final al repositorio. Además, realizó la vectorización de los datos e implementó el modelo de SGDClassifier y RidgeClassifier, revisó sus resultados en prueba y validación, y participó en la comparación con los demás algoritmos.
+
+Santiago asumió el rol de líder de negocio. Fue responsable de redactar la descripción general y los objetivos del proyecto, ayudo con el perfilamiento de los datos. También implementó el modelo de Complement NB  y SVC lineal calibrado, analizó las diferentes matrices de confusión y documentó los resultados en la wiki.
+
+Juan Pablo trabajó como líder de datos. Ayudo a completar el canvas. Preparó el conjunto de datos, verificó su validez y completitud. Implementó el modelo de Regresión Logística y SVC lineal revisó sus métricas de evaluación y colaboro para poder juntar los resultados de los distintos algoritmos para integrarlos en la wiki.
+
 
 
 
