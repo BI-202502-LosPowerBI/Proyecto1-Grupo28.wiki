@@ -221,9 +221,9 @@ Juan Pablo trabajó como líder de datos. Ayudo a completar el canvas. Preparó 
 
 **Distribución de puntos:**
 
-- Juan Diego : xx puntos
-- Santiago : xx puntos
-- Juan Pablo : xx puntos
+- Juan Diego : 34 puntos
+- Santiago : 33 puntos
+- Juan Pablo : 33 puntos
 
 
 **Uso de ChatGPT en el proyecto:**
