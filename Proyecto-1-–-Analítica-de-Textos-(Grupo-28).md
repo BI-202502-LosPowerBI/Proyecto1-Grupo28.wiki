@@ -23,7 +23,7 @@
 | **Sección** | **Descripción** |
 |-------------|-----------------|
 | **Tarea de Aprendizaje** | Es un aprendizaje supervisado en el que se asigna a cada opinión ciudadana una etiqueta correspondiente a un ODS (1, 3 o 4). Los resultados posibles son: clasificación en ODS 1 (Fin de la pobreza), ODS 3 (Salud y bienestar) u ODS 4 (Educación de calidad) y estos se obtienen en el instante de recibir un nuevo texto (tiempo cercano al real). |
-| **Decisiones** | ¿Cómo se convierten los resultados del modelo en recomendaciones o decisiones procesables para el usuario final? |
+| **Decisiones** | Los resultados del modelo permiten identificar de manera automática las problemáticas expresadas por los ciudadanos y asociarlas con los Objetivos de Desarrollo Sostenible. De esta manera las organizaciones pueden orientar de forma más precisa las políticas públicas, y en las áreas de los objetivos clave de este proyecto se puede priorizar los recursos en pobreza, salud y educación.|
 | **Propuesta de Valor** | ¿Quién es el beneficiario final? ¿De qué organización/empresa es? ¿Qué problemas específicos se abordan? ¿Qué riesgos puede tener para ese beneficiario el uso de este modelo? |
 | **Recolección de Datos (No diligenciar)** | ¿Cómo se obtiene el conjunto inicial de datos (bases de datos, APIs, etiquetado manual, etc.)? ¿Qué estrategias se aplican para actualizar los datos continuamente, controlando costos y manteniendo vigencia? |
 | **Fuentes de Datos** | ¿Qué fuentes de datos se utilizan (archivos, APIs, bases de datos internas/externas)? ¿Son adecuadas para el objetivo del análisis? |
