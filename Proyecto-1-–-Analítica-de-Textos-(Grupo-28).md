@@ -46,12 +46,16 @@ _Para ver de manera más específica los datos, dirigirse a la sección 2 dentro
 
 Luego para la preparación de los datos 
 Primero, revisamos la unicidad de las filas para asegurarnos de que no hubiera duplicados en el set de los datos. Confirmamos que todas las observaciones eran únicas, por lo que no fue necesario eliminar registros en este paso.
+
 Después verificamos la completitud de la información, comprobando que no existieran valores nulos en las columnas de textos ni en las etiquetas. Los resultados mostraron que no había valores faltantes, lo que permitió continuar sin necesidad de imputación ni eliminación de filas.
+
 En cuanto a la validez y consistencia, confirmamos que no hubiera textos vacíos o repetidos. Esto era importante para evitar sesgos y redundancias en el entrenamiento del modelo. Tras las pruebas, se verifico que todos los registros eran válidos y no se encontraron problemas en este aspecto.
+
 Posteriormente, realizamos la división de los datos en conjuntos de entrenamiento, prueba y validación. El set de datos se dividió de la siguiente manera, quedando aproximadamente un 70% para entrenamiento, un 20% para prueba y un 10% para validación. Así buscamos realizar las pruebas y entrenamientos de los modelos pensados. Luego para que no quede ningún sesgo sobre los datos de prueba se usan al final usar los datos de validación para elegir los mejores 3 modelos. 
+
 Finalmente, procedimos con la vectorización de los textos utilizando TF-IDF. Este proceso permitió transformar los textos en representaciones numéricas considerando unigramas y bigramas, descartando términos muy raros o demasiado frecuentes y normalizando los acentos. El resultado fue un vocabulario de más de dos mil términos, que sirvió como base para entrenar y evaluar los diferentes algoritmos.
 
-Para ver los detalles técnicos y el código de este proceso, dirigirse a la sección 3 del [Notebook](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/wiki/Proyecto-1-%E2%80%93-Anal%C3%ADtica-de-Textos-(Grupo-28)#ii-notebook-del-proyecto).
+Para ver los detalles numericos y el código de este proceso, dirigirse a la sección 3 del [Notebook](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/wiki/Proyecto-1-%E2%80%93-Anal%C3%ADtica-de-Textos-(Grupo-28)#ii-notebook-del-proyecto).
 
 
 - ### Modelado y evaluación  
