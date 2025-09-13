@@ -181,6 +181,9 @@ En la evaluación sobre el conjunto de prueba, los resultados fueron:
 * La clase ODS 3  alcanzó un F1-score de 0.963, la clase ODS 4 obtuvo 0.964, mientras que la clase ODS 1 presentó un valor más bajo de 0.931.
 
 - ### Resultados  
+
+A continuación, probamos los seis modelos con el conjunto de validación independiente, con el objetivo de confirmar su capacidad de generalización y comparar su rendimiento en datos no utilizados durante el entrenamiento. Para la comparación tuvimos en cuenta principalmente los valores de F1-score promedio, ya que permiten equilibrar la precisión y el recall de cada clase. De esta manera, podiamos realizar una eleccion de los tres mejores modelos.
+
 - ### Trabajo en equipo  
 
 
