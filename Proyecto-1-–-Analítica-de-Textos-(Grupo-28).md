@@ -3,7 +3,7 @@
 
 ### **Integrantes:** 
 
-* Juan Diego Rodriguez Barragan -
+* Juan Diego Rodriguez Barragan - 202221822
 * Juan Pablo Reyes Romero - 202310852
 * Santiago Pineda Quintero - 202023262
 
