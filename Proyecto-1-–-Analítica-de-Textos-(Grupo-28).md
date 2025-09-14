@@ -255,5 +255,6 @@ Esta IA fue de apoyo en el proyecto en aquellos momentos en los que se desconoc√
 
 ## V. Video
 
+[video](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/blob/main/video.mp4)
 
 
