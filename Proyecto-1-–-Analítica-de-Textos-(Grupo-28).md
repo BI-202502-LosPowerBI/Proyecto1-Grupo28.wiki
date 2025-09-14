@@ -33,6 +33,10 @@ Este proyecto tiene como propósito aplicar técnicas de analítica de textos y 
 
 **Modelo Canvas**
 
+[Canvas](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/blob/main/Canvas.pdf)
+
+Se vuelve a agregar el canvas en a wiki para que se facilite la legibilidad de este.
+
 | **Sección** | **Descripción** |
 |-------------|-----------------|
 | **Tarea de Aprendizaje** | Es un aprendizaje supervisado en el que se asigna a cada opinión ciudadana una etiqueta correspondiente a un ODS (1, 3 o 4). Los resultados posibles son: clasificación en ODS 1 (Fin de la pobreza), ODS 3 (Salud y bienestar) u ODS 4 (Educación de calidad) y estos se obtienen en el instante de recibir un nuevo texto (tiempo cercano al real). |
