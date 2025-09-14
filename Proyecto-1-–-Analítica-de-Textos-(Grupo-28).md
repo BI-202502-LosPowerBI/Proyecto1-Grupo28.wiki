@@ -79,7 +79,7 @@ _Para ver los detalles numericos y el código de este proceso, dirigirse a la se
 
 Antes de pasar con los 3 modelos principales, cada integrante del grupo implementó dos modelos de clasificación distintos. De esta manera, se buscó explorar varios enfoques de aprendizaje supervisado y contar con diferentes alternativas. Esto nos permite identificar cuáles eran los más funcionales y apropiados para la clasificación y el problema del negocio. Las métricas que seran usadas sirven para medir la calidad de los modelos. Precisión indica qué tan correcto es el modelo al clasificar las opiniones, recall muestra qué tanto logra identificar de cada tema sin dejar casos por fuera, y el F1-score combina ambas medidas para dar una visión equilibrada del desempeño.
 
-_Los modelos y las metricas obtenidas para cada uno se pueden encontrar en la sección 4 del [Notebook](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/wiki/Proyecto-1-%E2%80%93-Anal%C3%ADtica-de-Textos-(Grupo-28)#ii-notebook-del-proyecto)._
+_Los modelos y las metricas obtenidas para cada uno se pueden encontrar en la sección 4 del notebook.
 
 **Regresión Logística** 
 
