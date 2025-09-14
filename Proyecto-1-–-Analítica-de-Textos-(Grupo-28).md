@@ -228,7 +228,7 @@ Juan Pablo trabajó como líder de datos. Ayudo a completar el canvas. Preparó 
 
 **Uso de ChatGPT en el proyecto:**
 
-Esta IA fue de apoyo en el proyecto en aquellos momentos en los que se desconocían los métodos para poder desarrollar ciertas acciones que se requerían. Se comprende desde código desconocido para el desarrollo de modelos, hasta los inputs correctos para poder integrar las gráficas de análisis. Cumplió la labor de recurso en caso de desconocimiento o estancamiento precisamente.
+Esta IA fue de apoyo en el proyecto en aquellos momentos en los que se desconocían los métodos para poder desarrollar ciertas acciones que se requerían. Se comprende desde código desconocido para el desarrollo de modelos, los inputs correctos para poder integrar las gráficas de análisis, ademas de ayuda con la redacción de la wiki. Cumplió la labor de recurso en caso de desconocimiento o estancamiento precisamente.
 
 
 **Reuniones de Grupo:**
