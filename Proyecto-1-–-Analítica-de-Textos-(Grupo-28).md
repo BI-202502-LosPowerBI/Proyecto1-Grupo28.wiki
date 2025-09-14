@@ -26,7 +26,7 @@ Este proyecto tiene como propósito aplicar técnicas de analítica de textos y 
 
 ## II. Notebook del Proyecto
 
-
+[Notebook](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/blob/main/Proyecto_1_Entrega_1.ipynb)
 
 ## III. Etapa 1 – Construcción de Modelos de Analítica de Textos
 - ### Documentación del proceso de aprendizaje automático  
@@ -54,7 +54,7 @@ Primero, analizamos la distribución de la variable objetivo (ODS 1, 3 y 4). Los
 
 Luego, exploramos las características de los textos, particularmente su longitud en palabras y caracteres. Identificamos que los textos tienen en promedio alrededor de 108 palabras y 683 caracteres, con una dispersión moderada. La mayoría de los textos se encuentran entre 80 y 130 palabras, aunque existen algunos más extensos que superan las 250 palabras. Este análisis nos permitió entender que los datos son lo suficientemente descriptivos para ser procesados. 
 
-_Para ver de manera más específica los datos, dirigirse a la sección 2 dentro del [Notebook](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/wiki/Proyecto-1-%E2%80%93-Anal%C3%ADtica-de-Textos-(Grupo-28)#ii-notebook-del-proyecto)._
+_Para ver de manera más específica los datos, dirigirse a la sección 2 dentro del [Notebook](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/wiki/Proyecto-1-%E2%80%93-Anal%C3%ADtica-de-Textos-(Grupo-28)#ii-notebook-del-proyecto)._ https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/blob/main/Proyecto_1_Entrega_1.ipynb
 
 Siguiendo con la preparación de los datos: 
 
