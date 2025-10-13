@@ -3,7 +3,7 @@
 
 **Modelo Canvas**
 
-[Canvas](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/blob/main/Canvas.pdf)
+[Canvas](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/blob/main/resultados/Canvas.pdf)
 
 Se vuelve a agregar el canvas en a wiki para que se facilite la legibilidad de este.
 
@@ -220,9 +220,9 @@ Esta IA fue de apoyo en el proyecto en aquellos momentos en los que se desconoc√
 
 ## IV. Datos de Prueba
 
-[Archivo de datos de prueba](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/blob/main/datos_prediccion_proyecto.xlsx)
+[Archivo de datos de prueba](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/blob/main/datos_etapa_1/datos_prediccion_proyecto.xlsx)
 
 
 ## V. Video
 
-[video](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/blob/main/video.mp4)
+[video](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/blob/main/resultados/video.mp4)
