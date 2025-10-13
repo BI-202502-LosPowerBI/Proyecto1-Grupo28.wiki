@@ -1,4 +1,4 @@
-# III. Etapa 1 – Construcción de Modelos de Analítica de Textos
+# Etapa 1 – Construcción de Modelos de Analítica de Textos
 - ### Documentación del proceso de aprendizaje automático  
 
 **Modelo Canvas**
@@ -218,10 +218,10 @@ Esta IA fue de apoyo en el proyecto en aquellos momentos en los que se desconoc�
 
 
 
-## IV. Datos de Prueba
+## I. Datos de Prueba
 
 [Archivo de datos de prueba](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/blob/main/datos_etapa_1/datos_prediccion_proyecto.xlsx)
 
 
-## V. Video
+## II. Video
 [video](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/blob/main/resultados/video_etapa1.mp4)
