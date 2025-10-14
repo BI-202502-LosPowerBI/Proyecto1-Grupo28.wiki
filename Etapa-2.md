@@ -1,1 +1,1 @@
-[Doc](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/blob/main/resultados/Proyecto-1-doc.pdf)
+[Documentación Etapa 2](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/blob/main/resultados/Proyecto-1-doc.pdf)
