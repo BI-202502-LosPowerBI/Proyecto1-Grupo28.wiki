@@ -28,6 +28,7 @@ Este proyecto tiene como propósito aplicar técnicas de analítica de textos y 
 [Notebook](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/blob/main/Proyecto_1_Entrega_1.ipynb)
 
 ## III. Aplicación web
+[Instrucciones despliegue](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/blob/main/README.md)
 
 ## IV. Etapa 1
 [Documentacion Etapa 1](https://github.com/BI-202502-LosPowerBI/Proyecto1-Grupo28/wiki/Etapa-1)
